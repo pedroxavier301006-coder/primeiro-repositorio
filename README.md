@@ -57,3 +57,5 @@ Existem dois tipos de bancos de dados: relacionais (mySQL) e não relacionais (R
 Os Bancos Relacionais usam a linguagem SQL - 'siquel' - Structured Query Language - Linguagem Estruturada de Consultas  
 
 https://onecompiler.com/mysql
+
+# Eu amo programação
